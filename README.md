@@ -1,1 +1,1 @@
-# Micropolar phase-field model for thermomechanical fatigue
+# Micropolar phase-field model for thermo-mechanical fatigue
